@@ -1,0 +1,6 @@
+fastapi0.110.0
+uvicorn0.28.0
+httpx0.27.0
+slack-sdk3.27.0
+pydantic2.6.4
+python-dotenv1.0.1
